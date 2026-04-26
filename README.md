@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ArogyaAI
 
 An AI-powered multimodal health assistant built with FastAPI, LangChain, Qdrant, and Streamlit. It helps users understand their symptoms, interpret medical reports, and get short OTC medicine course recommendations.
@@ -175,3 +176,6 @@ User uploads prescription/report image
 - PDFs in `data/` are auto-ingested on every server startup — no manual upload needed
 - Qdrant runs fully in-memory — no Docker or external server required
 - The `.env` file is gitignored — never commit your API key
+=======
+# ArogyaAI
+>>>>>>> eaf848937d7afbf4f7ff1d9c5883ca56c332709e
